@@ -7,6 +7,7 @@ Run a local, open-weight coding LLM (**Qwen2.5-Coder**, via Ollama) entirely ins
 
 ##  How it works
 
+
 ```mermaid
 flowchart LR
     A[You] -->|type in terminal| B(colab-xterm)
